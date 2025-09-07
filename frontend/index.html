@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sports Event Booking</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+</head>
+<body>
+  <!-- 1. Logo/title -->
+  <h1 id="logo">sportify🏃🏽</h1>
+  <h2 id="logo2"> Upcoming Events</h2>
+  <!-- 2 & 3. Event list with image/poster and name -->
+  <div id="event-list" class="event-list"></div>
+  <button id="tton">See more..</button>
+
+  <!-- 4. Booking area below events list -->
+ <div id="booking-area">
+  <h2>Reserve Your Spot</h2>
+  <select id="event-dropdown"></select>
+  <input type="text" id="username" placeholder="Enter your name" required />
+
+  <!-- THIS SHOULD EXIST -->
+  <div style="text-align:center;margin:8px 0;"><b>Book Your Ticket(s)</b></div>
+  <div id="seat-grid"></div>
+  <p id="selected-seat-display"></p>
+
+  <button id="book-btn">Book Ticket</button>
+  <div id="booking-message"></div>
+  <div id="qr-code-display"></div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-brand">
+    <span class="footer-logo">SPORTIFY <span class="footer-icon">🏃‍♂️</span></span>
+    <div class="copyright">
+      Copyright © 2025<br>
+      Bringing fans closer to the action.
+    </div>
+  </div>
+  <div class="footer-links">
+    <a href="#">Home</a>
+    <a href="#">Contact us</a>
+    <a href="#">How it works</a>
+    <a href="#">Privacy policy</a>
+    <a href="#">Our mission</a>
+    <a href="#">Events</a>
+    
+  </div>
+<div class="footer-social">
+  <a href="https://twitter.com/" target="_blank" rel="noopener"><i class="fab fa-twitter"></i></a>
+  <a href="https://www.instagram.com/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+  <a href="https://www.threads.net/" target="_blank" rel="noopener"><i class="fa-brands fa-threads"></i></a>
+  <a href="https://www.youtube.com/" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
+</div>
+
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
